@@ -32,9 +32,9 @@
   <img src="icon.png" alt="">
   <div><h1>Cora Privacy Policy</h1></div>
 </header>
-<p class="sub">Cora: Phone Cleaner &amp; Storage · Effective 13 November 2026 (version 1.3)</p>
+<p class="sub">Cora: Phone Cleaner &amp; Storage · Effective 27 November 2026 (version 1.4)</p>
 
-<div class="note"><strong>The short version.</strong> Cora works on your phone. Your photos, videos, files, contacts and app information are read on your phone and never uploaded. We run no server, have no account system and show <strong>no ads</strong>. Cora connects only to Google Play (when you buy or restore Premium, or if you turn on the optional version check) and to Cloudflare's public speed test, only when you tap "Test speed". If you connect Gmail, Cora reads email details from Google directly onto your phone (section 4).</div>
+<div class="note"><strong>The short version.</strong> Cora works on your phone. Your photos, videos, files, contacts and app information are read on your phone and never uploaded. We run no server, have no account system and show <strong>no ads</strong>. Cora connects only to Google Play (when you buy or restore Premium, or if you turn on the optional version check) and to Cloudflare's public speed test, only when you tap "Test speed". If you connect Gmail, Cora talks to Gmail directly from your phone; your email details are never sent to us (section 4).</div>
 
 <h2>1. Who we are</h2>
 <p>Cora ("Cora", "we", "us") is a storage and video tool for Android, published on Google Play by the developer named on its Google Play listing. For any privacy question, email <a href="mailto:friendlink00@gmail.com">friendlink00@gmail.com</a>.</p>
@@ -67,23 +67,26 @@
 <p>In Network Doctor, "Test speed" downloads from and uploads random data to Cloudflare's public speed test (speed.cloudflare.com) for a few seconds. As with any website, Cloudflare sees your IP address. No personal data, files or identifiers are sent, and nothing runs unless you tap. See the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>.</p>
 
 <h2>4. Gmail and Google user data</h2>
-<p>Cora's email cleaner is optional. It works only if you connect a Gmail account yourself, with Google's own sign-in screen. Until then Cora has no access to your email.</p>
-<h3>What Cora accesses, and why</h3>
+<p>Cora's email cleaner is optional. Until you connect a Gmail account yourself, Cora has no access to your email. There are two ways to connect, and you choose.</p>
+<h3>A. Counts only — Google's own sign-in</h3>
+<p>You sign in on Google's screen and allow Cora to <strong>read your email labels</strong> (<code>gmail.labels.readonly</code>) and to know your email address (<code>email</code>). Cora then sees only how many emails each label holds (for example Promotions, Social, Spam, Trash) and how many are unread. <strong>It cannot see who sent your emails, what they say, or any attachment, and it cannot change anything.</strong> To clean up, Cora opens Gmail on the emails you chose, and you delete them there.</p>
+<h3>B. Full clean — your Gmail address and an app password</h3>
+<p>If you want Cora itself to sort and delete, you sign in with your Gmail address and an <strong>app password</strong>: a 16-letter code Google creates for one app when you ask it to (it requires Google's 2-Step Verification). It is <strong>not your Google password</strong>, Cora never asks for your Google password, and you can remove the app password at any time in your <a href="https://myaccount.google.com/apppasswords">Google Account → App passwords</a>.</p>
 <div class="tbl"><table>
-<tr><th>Google permission</th><th>What Cora reads or does</th><th>Why</th></tr>
-<tr><td>Read email details (<code>gmail.metadata</code>)</td><td>For each email: sender, subject, date, size, labels (such as Inbox, Spam, Promotions) and the List-Unsubscribe header. <strong>Never the message body or attachments.</strong></td><td>To group your mail by sender and category, show which senders fill your mailbox, and offer to unsubscribe or clean up</td></tr>
-<tr><td>Move email (<code>gmail.modify</code>)</td><td>Moves emails you choose to Gmail's Trash, and moves email wrongly in Spam back to your inbox</td><td>Only when you confirm it on screen. This permission is asked for separately, the first time you choose to trash something</td></tr>
+<tr><th>What Cora reads or does</th><th>Why</th></tr>
+<tr><td>For each email: sender, subject, date, size, read or unread, Gmail's category (such as Promotions), Gmail's own message and conversation numbers, and the List-Unsubscribe and List-Id headers. <strong>Never the message body or attachments</strong> — Cora asks Gmail for these header lines only.</td><td>To group your mail by sender and category, show which senders fill your mailbox and how much you open, and offer to unsubscribe</td></tr>
+<tr><td>Moves emails you choose to Gmail's Trash, puts them back when you tap Undo, and moves email wrongly in Spam back to your inbox</td><td>Only when you confirm it on screen</td></tr>
 </table></div>
-<h3>How Google user data is handled</h3>
+<p>Cora connects straight from your phone to Gmail (<code>imap.gmail.com</code>), encrypted (TLS). The app password is kept <strong>only on your phone</strong>, encrypted with a key held in Android's secure key store, and is sent only to Gmail, to sign in. It is never sent to us or to anyone else.</p>
+<h3>How your email data is handled (both ways)</h3>
 <ul>
-<li><strong>Stored on your phone only</strong>, in Cora's private app storage, which other apps cannot read. Cora has no server: your Gmail data is never sent to us or to anyone else.</li>
+<li><strong>Stored on your phone only</strong>, in Cora's private app storage, which other apps cannot read. Cora has no server: your email data is never sent to us or to anyone else.</li>
 <li><strong>Not shared, not sold, not used for advertising</strong>, and not used to train any AI or machine-learning model. No person reads your email.</li>
 <li><strong>Every change is yours:</strong> Cora never sends, permanently deletes or edits email. Moved email stays in Gmail's Trash for 30 days, where you can restore it, and each clean-up is recorded on the phone so it can be undone.</li>
-<li><strong>Kept until you remove it:</strong> mail details stay on the phone until you delete them. When you disconnect Gmail in Cora, you choose whether the stored mail details are deleted too. Uninstalling Cora, or clearing its storage, deletes all mail data it stored.</li>
-<li><strong>Disconnect any time</strong> inside Cora (Clean → Mailbox sync → Disconnect Gmail), which asks Google to withdraw Cora's access, or in your <a href="https://myaccount.google.com/permissions">Google Account → Third-party access</a>. Cora then cannot read anything more.</li>
-<li>Connections to Gmail are encrypted (HTTPS).</li>
+<li><strong>Kept until you remove it:</strong> email details stay on the phone until you clear Cora's storage or uninstall it, which deletes everything Cora stored.</li>
+<li><strong>Disconnect any time:</strong> for Full clean, tap <em>Sign out of Full clean</em> in Cora's Email screen (Cora forgets the app password) and remove the app password in your Google Account; for counts only, tap <em>Disconnect Gmail</em> in Cora, or remove Cora in your <a href="https://myaccount.google.com/permissions">Google Account → Third-party access</a>. Cora then cannot read anything more.</li>
 </ul>
-<p><strong>Limited Use.</strong> Cora's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<p><strong>Limited Use.</strong> Cora's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Cora handles email read through an app password by the same rules.</p>
 
 <h2>5. What we do not do</h2>
 <ul>
@@ -94,7 +97,7 @@
 </ul>
 
 <h2>6. Keeping data safe</h2>
-<p>Data Cora keeps is stored in its private app storage, which other apps cannot read. Connections to Google (purchases, and Gmail when available) are encrypted (HTTPS).</p>
+<p>Data Cora keeps is stored in its private app storage, which other apps cannot read. Connections to Google and Gmail are encrypted (HTTPS or TLS). A Gmail app password, if you give one, is encrypted on the phone with a key from Android's secure key store.</p>
 
 <h2>7. Your choices and rights</h2>
 <ul>
